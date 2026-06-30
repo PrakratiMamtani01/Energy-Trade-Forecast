@@ -1,0 +1,200 @@
+{
+  "source": "data/fr/fr_da_dataset.parquet",
+  "index_integrity": {
+    "tz": "UTC",
+    "is_utc": true,
+    "monotonic_increasing": true,
+    "n_rows": 100056,
+    "expected_rows_perfect_grid": 100056,
+    "n_duplicate_timestamps": 0,
+    "n_absent_rows_vs_grid": 0,
+    "absent_examples": [],
+    "span": [
+      "2015-01-01 00:00:00+00:00",
+      "2026-05-31 23:00:00+00:00"
+    ]
+  },
+  "missingness": {
+    "total_rows": 100056,
+    "per_column": {
+      "da_price_eur_mwh": {
+        "missing": 104,
+        "missing_pct": 0.1039
+      },
+      "load_fc_mw": {
+        "missing": 0,
+        "missing_pct": 0.0
+      },
+      "solar_fc_mw": {
+        "missing": 1523,
+        "missing_pct": 1.5221
+      },
+      "wind_onshore_fc_mw": {
+        "missing": 584,
+        "missing_pct": 0.5837
+      },
+      "wind_offshore_fc_mw": {
+        "missing": 75398,
+        "missing_pct": 75.3558
+      }
+    },
+    "by_year_pct": {
+      "2015": {
+        "da_price_eur_mwh": 1.096,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.221,
+        "wind_onshore_fc_mw": 0.502,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2016": {
+        "da_price_eur_mwh": 0.0,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 2.015,
+        "wind_onshore_fc_mw": 1.651,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2017": {
+        "da_price_eur_mwh": 0.034,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.256,
+        "wind_onshore_fc_mw": 0.183,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2018": {
+        "da_price_eur_mwh": 0.011,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.199,
+        "wind_onshore_fc_mw": 0.331,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2019": {
+        "da_price_eur_mwh": 0.0,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.53,
+        "wind_onshore_fc_mw": 0.491,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2020": {
+        "da_price_eur_mwh": 0.0,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 2.413,
+        "wind_onshore_fc_mw": 1.594,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2021": {
+        "da_price_eur_mwh": 0.0,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.45,
+        "wind_onshore_fc_mw": 1.05,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2022": {
+        "da_price_eur_mwh": 0.023,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.096,
+        "wind_onshore_fc_mw": 0.274,
+        "wind_offshore_fc_mw": 100.0
+      },
+      "2023": {
+        "da_price_eur_mwh": 0.011,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 1.005,
+        "wind_onshore_fc_mw": 0.285,
+        "wind_offshore_fc_mw": 60.16
+      },
+      "2024": {
+        "da_price_eur_mwh": 0.011,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 0.706,
+        "wind_onshore_fc_mw": 0.011,
+        "wind_offshore_fc_mw": 0.0
+      },
+      "2025": {
+        "da_price_eur_mwh": 0.0,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 0.616,
+        "wind_onshore_fc_mw": 0.011,
+        "wind_offshore_fc_mw": 0.0
+      },
+      "2026": {
+        "da_price_eur_mwh": 0.0,
+        "load_fc_mw": 0.0,
+        "solar_fc_mw": 6.926,
+        "wind_onshore_fc_mw": 0.662,
+        "wind_offshore_fc_mw": 0.0
+      }
+    }
+  },
+  "duplicates": {
+    "duplicate_timestamps": 0,
+    "fully_duplicate_rows": 0
+  },
+  "outliers": {
+    "da_price_eur_mwh": {
+      "min": -497.8,
+      "max": 2987.78,
+      "hard_below_min_ERROR": 0,
+      "hard_above_max_ERROR": 0,
+      "statistical_extremes_REVIEW": 2027,
+      "negative_count": 1511,
+      "negative_pct": 1.512,
+      "note": "negative prices are legitimate market signal (low demand + high RES); not anomalies, never removed"
+    },
+    "load_fc_mw": {
+      "min": 27650.0,
+      "max": 95150.0,
+      "hard_below_min_ERROR": 0,
+      "hard_above_max_ERROR": 0,
+      "statistical_extremes_REVIEW": 0
+    },
+    "solar_fc_mw": {
+      "min": 0.0,
+      "max": 20796.17383,
+      "hard_below_min_ERROR": 0,
+      "hard_above_max_ERROR": 0,
+      "statistical_extremes_REVIEW": 42732
+    },
+    "wind_onshore_fc_mw": {
+      "min": 133.5,
+      "max": 21744.76,
+      "hard_below_min_ERROR": 0,
+      "hard_above_max_ERROR": 0,
+      "statistical_extremes_REVIEW": 0
+    },
+    "wind_offshore_fc_mw": {
+      "min": 0.0,
+      "max": 1958.08008,
+      "hard_below_min_ERROR": 0,
+      "hard_above_max_ERROR": 0,
+      "statistical_extremes_REVIEW": 0
+    }
+  },
+  "dst": {
+    "utc_duplicate_timestamps": 0,
+    "n_spring_forward_days_23h": 12,
+    "n_fall_back_days_25h": 11,
+    "spring_days_all_in_march": true,
+    "fall_days_all_in_october": true,
+    "spring_examples": [
+      "2015-03-29",
+      "2016-03-27",
+      "2017-03-26"
+    ],
+    "fall_examples": [
+      "2015-10-25",
+      "2016-10-30",
+      "2017-10-29"
+    ],
+    "interior_days_with_unexpected_hour_count": [],
+    "boundary_local_days_excluded": [
+      "2015-01-01",
+      "2026-06-01"
+    ],
+    "verdict_dst_correct": true,
+    "note": "stored in UTC, so the grid has no gaps/dupes; the only 23h/25h LOCAL days are DST Sundays, proving the timeline is physically correct. Naive-local storage would instead show duplicate Oct 02:00 hours and a missing Mar 02:00 hour. Duplicate timestamps are reported under 'duplicates'; boundary partial days excluded."
+  },
+  "figures": [
+    "data/fr/qa/fig_coverage.png",
+    "data/fr/qa/fig_dst.png"
+  ]
+}

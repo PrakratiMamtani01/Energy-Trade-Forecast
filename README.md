@@ -1,4 +1,4 @@
-# cobblestone_energy
+# Energy Trade Forecasting
 
 **French Day-Ahead power fair-value forecasting → prompt curve views**
 
@@ -102,7 +102,7 @@ read from the environment only.
 ### Full run (recommended)
 
 ```bash
-python run_all.py
+python -m scripts.run_all
 ```
 
 `run_all.py` chains every stage via `python -m scripts.run_*` subprocess calls.

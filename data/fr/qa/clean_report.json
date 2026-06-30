@@ -1,0 +1,17 @@
+{
+  "rows_in": 100056,
+  "columns_dropped": [
+    "wind_offshore_fc_mw"
+  ],
+  "driver_gaps_interpolated": {
+    "load_fc_mw": 0,
+    "solar_fc_mw": 800,
+    "wind_onshore_fc_mw": 172
+  },
+  "driver_nan_remaining": {
+    "solar_fc_mw": 723,
+    "wind_onshore_fc_mw": 412
+  },
+  "rows_dropped_nan_price": 104,
+  "rows_out": 99952
+}
